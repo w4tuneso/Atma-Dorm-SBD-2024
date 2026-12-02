@@ -28,7 +28,7 @@ const DATA_ANGGOTA = [
     nama: "Istyn",
     nl: "Kristina Felisitas Noto Mali",
     daerah: "Kodi, Sumba Barat Daya",
-    lahir: "Admin bilang dia nyusul lahirnya",
+    lahir: "20 November 2005",
     foto: "resource gambar/Kristyn.jpeg",
     ig: "#",
     in: "#",
