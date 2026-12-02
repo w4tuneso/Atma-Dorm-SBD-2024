@@ -96,7 +96,7 @@ const DATA_ANGGOTA = [
     daerah: "Ende Flores",
     lahir: "unknown",
     foto: "resource gambar/George.jpeg",
-    ig: "https://www.instagram.com/okdahboy?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==",
+    ig: "https://www.instagram.com/george_jo___?bqrl=MWJydGN0ZnBpMDQ1bQ==",
     in: "www.linkedin.com/in/george-kunemara-262b47318",
     desc: "Anomali pendiam satu ini kadang tidak sinkron antara isi kepala dan tindakan. Tampangnya di foto sih yahhh seperti yang kalian lihat. Lebih jago 'mendorong' karena tidak begitu 'menarik'--ooppsss Hahahaha. Tapi beliau ini tidak jelek-jelek amat kok. Hahahahahaha",
   },
